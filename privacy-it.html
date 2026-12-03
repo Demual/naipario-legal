@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informativa sulla privacy · Naipario</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem;
+    color: #2b2622; background: #fbf6ef;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f1eae1; background: #1d1a18; }
+    td, th { border-color: #3a332e !important; }
+  }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin-bottom: .25rem; }
+  h2 { font-size: 1.25rem; margin-top: 2.5rem; color: #1e5d63; }
+  h3 { font-size: 1.05rem; margin-top: 1.75rem; }
+  a { color: #1e5d63; }
+  @media (prefers-color-scheme: dark) { h2 { color: #7cc3c8; } a { color: #7cc3c8; } }
+  .fecha { opacity: .7; font-size: .9rem; }
+  .clave { border-inline-start: 4px solid #8c3e24; padding-block: .5rem; padding-inline: 1rem 0; margin: 1.5rem 0; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+  th, td { text-align: start; padding: .6rem .5rem; border-bottom: 1px solid #dccfbd; vertical-align: top; }
+  th { font-weight: 600; }
+  code { background: rgba(127,127,127,.15); padding: .1rem .3rem; border-radius: 3px; font-size: .9em; }
+  footer { margin-top: 3rem; font-size: .9rem; opacity: .75; }
+</style>
+</head>
+<body>
+
+<h1>Informativa sulla privacy</h1>
+<p class="fecha">App <strong>Naipario</strong> (<code>com.jrsoft.baraja</code>) · Ultimo aggiornamento: 3 dicembre 2026</p>
+
+<div class="clave">
+<p><strong>In una frase:</strong> Naipario salva le tue partite, le tue impostazioni e i tuoi progressi sul tuo telefono. Non ci sono account né server propri, e nulla di tutto ciò esce dal telefono, tranne quando giochi con telefoni vicini o salvi un backup. A parte questo, escono solo i dati tecnici e pubblicitari che raccolgono le librerie di Google, spiegati più sotto.</p>
+</div>
+
+<h2>Titolare del trattamento</h2>
+<p>Il titolare del trattamento è <strong>JR Soft</strong>, nome commerciale di <strong>Javier Román Sáez</strong>, sviluppatore dell'app Naipario. Puoi scrivere a <strong><a href="mailto:demual@gmail.com">demual@gmail.com</a></strong>.</p>
+
+<h2>Cosa questa app NON fa</h2>
+<ul>
+  <li><strong>Non c'è registrazione, account, nome utente né password.</strong> Non ti viene mai chiesto un indirizzo email, un numero di telefono, il tuo vero nome né la tua posizione.</li>
+  <li><strong>Non carica online le tue partite.</strong> La partita in corso, le statistiche, le sfide del giorno, i progressi nella scuola e le impostazioni vengono salvati sul tuo telefono. Questa app non ha server propri.</li>
+  <li><strong>Non include strumenti propri di analisi né di segnalazione degli arresti anomali</strong> (né Google Analytics, né Firebase Analytics, né Crashlytics). Le librerie di Google invece inviano i loro dati tecnici, spiegati più sotto.</li>
+  <li><strong>JR Soft non riceve né conserva i tuoi dati (tranne le email che ci invii) e non consegna a nessuno elenchi o database che li contengano.</strong> Per mostrare e misurare gli annunci, l'SDK pubblicitario di Google (AdMob) raccoglie per conto suo identificatori del dispositivo e altri dati tecnici e li invia a Google, come spiegato più sotto. Alcune leggi statunitensi sulla privacy considerano «vendita» o «condivisione» di dati personali il fatto di lasciare che l'SDK di un terzo raccolga questi dati per la pubblicità personalizzata; se vivi lì, puoi opporti (vedi «Residenti negli Stati Uniti»).</li>
+  <li><strong>Non chiede l'autorizzazione per usare</strong> la tua posizione, il microfono, la fotocamera, i tuoi contatti né i tuoi file. I backup in un file si salvano e si aprono con le schermate di Android, e solo quelli che scegli tu.</li>
+  <li><strong>Non ci sono acquisti, monete, loot box né scommesse.</strong> Il gioco è gratuito, e i punti delle partite non valgono nulla fuori da esse: non si comprano, non si scambiano e non si vincono premi con essi.</li>
+  <li><strong>I tuoi dati non vengono inclusi nel backup di Android sul cloud di Google.</strong></li>
+</ul>
+
+<h2>Autorizzazioni</h2>
+<ul>
+  <li><strong>Dispositivi nelle vicinanze</strong> (Bluetooth: cercare, rendersi visibile e connettersi; e dispositivi Wi-Fi nelle vicinanze), più lo stato del Wi-Fi: solo per giocare con telefoni vicini, con Android 13 o versioni successive. Vengono richieste quando entri in quella modalità, mai all'apertura dell'app. Sono contrassegnate in modo che Android non le usi per sapere dove ti trovi, e l'app non ha alcuna autorizzazione di accesso alla posizione.</li>
+  <li>Internet, stato della rete e ID pubblicità (<code>AD_ID</code> e le autorizzazioni dei servizi pubblicitari di Android), necessari per la pubblicità (vedi più sotto).</li>
+  <li>Quelle che le librerie di Google aggiungono per conto proprio (<code>WAKE_LOCK</code> e <code>FOREGROUND_SERVICE</code>), che non danno accesso a nessun tuo dato.</li>
+  <li>I suoni e la vibrazione non richiedono alcuna autorizzazione.</li>
+</ul>
+
+<h2>Giocare con telefoni vicini</h2>
+<p>Per giocare con telefoni vicini si usano Bluetooth e Wi-Fi; viaggiano solo il soprannome e le giocate (con i dati tecnici che servono alla partita), e non escono dalla rete locale. Nel dettaglio:</p>
+<ul>
+  <li>Usa Google Nearby Connections, dei servizi Google Play. Collega i telefoni (da 2 a 4) direttamente, via Bluetooth o Wi-Fi, senza passare da internet né da server, e la connessione è cifrata.</li>
+  <li><strong>Il tuo soprannome</strong> lo scegli tu e può essere qualsiasi; non è necessario che sia il tuo nome. Mentre crei o cerchi una partita, lo vedono i telefoni vicini che hanno Naipario aperto e stanno cercando una partita. Non si usa mai il nome del telefono né quello del tuo account.</li>
+  <li>Una volta collegati, i telefoni si scambiano:
+    <ul>
+      <li>il soprannome;</li>
+      <li>un identificatore casuale creato dall'app per riconoscerti se la connessione si interrompe (non è quello del telefono né quello del tuo account), e una chiave casuale di quella partita per verificare che sei tu al rientro (non serve a nulla fuori dalla partita);</li>
+      <li>la versione dell'app;</li>
+      <li>le giocate e le proposte di rivincita o di lasciare la partita;</li>
+      <li>per mescolare, numeri casuali di ogni telefono e il relativo sigillo, in modo che nessuno scelga la distribuzione e ciascuno possa verificarla alla fine («Verifica la distribuzione»).</li>
+    </ul>
+  </li>
+  <li>Chi crea la partita manda a ogni telefono solo ciò che quel giocatore può vedere al tavolo: mai le carte degli altri.</li>
+  <li>Gli altri giocatori vedono il tuo soprannome e la partita. Per «Ritrovarsi» un altro giorno, ogni telefono salva i soprannomi degli altri e la partita finché non è conclusa o scegli «Dimentica quella partita».</li>
+  <li>I servizi Google Play possono inviare a Google statistiche tecniche sulla connessione, senza il tuo soprannome né le tue mosse: quanto tempo serve per trovare gli altri telefoni e per collegarsi, se la connessione è affidabile, e il modello del telefono, il paese, la versione di Android e il nome dell'app. Google le usa per migliorare il servizio, secondo la propria informativa, e puoi disattivarle nelle impostazioni Google del telefono (utilizzo e diagnostica).</li>
+</ul>
+
+<h2>Dati che restano solo sul tuo telefono</h2>
+<p>Queste informazioni sono conservate nella memoria privata dell'app. Spariscono se disinstalli l'app o se ne cancelli i dati dalle impostazioni di Android.</p>
+<ul>
+  <li>La partita in corso contro la macchina («Continua la partita»): il gioco, le sue opzioni, il livello, il numero con cui si mescola e le giocate.</li>
+  <li>Le tue statistiche per gioco (a parte, quelle delle partite con telefoni vicini).</li>
+  <li>Le sfide del giorno che hai superato.</li>
+  <li>I tuoi progressi nella scuola.</li>
+  <li>Le tue impostazioni: modalità semplice, carte grandi, suono, vibrazione, mazzo, dorso e velocità della macchina.</li>
+  <li>Il tuo soprannome per il gioco con telefoni vicini, il tuo identificatore casuale di giocatore e, se c'è una partita vicina in corso, i soprannomi degli altri, le chiavi di quella partita e la partita.</li>
+  <li>Quante partite hai vinto e quando ti è stata chiesta l'ultima valutazione, per non chiedertela più di una volta ogni quattro mesi.</li>
+  <li>La tua scelta sugli annunci, che il modulo di consenso di Google salva sul telefono, per non chiedertela di nuovo.</li>
+</ul>
+
+<h3>Backup e cambio di telefono</h3>
+<p>Il backup di Android nel cloud (quello del tuo account Google) è disattivato per i dati di questa app: non ne viene caricato nessuno. Android salva invece nel tuo account l'elenco delle app che avevi installato, per reinstallarle, ma quell'elenco è gestito da Google e non contiene dati dell'app.</p>
+<p>Se, configurando un nuovo telefono, copi i tuoi dati direttamente da quello vecchio, con o senza cavo, i dati dell'app possono passare al nuovo telefono. Questo trasferimento lo chiedi tu e lo esegue Android, con il suo strumento o con quello del produttore del telefono, alle loro condizioni. Secondo la documentazione di Android, va da un telefono all'altro senza passare da server. In nessun caso passa dai nostri: JR Soft non riceve nulla.</p>
+<p>Che avvenga dipende dalla versione di Android e dal produttore (con Android 8 o precedenti non avviene), quindi non possiamo garantirlo. Se configuri il nuovo telefono dal backup del tuo account Google, senza quello vecchio, i dati di questa app non tornano, perché non sono in quel backup. Per non dipendere da questo, puoi salvare tu un backup in un file (vedi più sotto). La tua scelta sugli annunci non viene trasferita: sul nuovo telefono l'app te la richiederà.</p>
+
+<h2>Quello che decidi di condividere tu</h2>
+<ul>
+  <li><strong>Condividere l'app.</strong> «Condividi l'app» (Impostazioni → Informazioni) consegna all'app che scegli un testo con il link di Naipario su Google Play. Il link contiene un parametro che indica solo che proviene dalla condivisione dell'app, senza alcun tuo dato. Da quel momento lo gestisce quell'app, secondo le sue condizioni.</li>
+  <li><strong>Backup in un file.</strong> «Salva il backup in un file» (Impostazioni → Backup) salva un file (<code>naipario-AAAA-MM-GG.json</code>) con le tue impostazioni, statistiche, sfide del giorno, progressi della scuola, la partita in corso e il tuo soprannome, dove vuoi tu, con la schermata di Android. Se quella cartella si sincronizza con un cloud (per esempio Google Drive), lo fa il servizio che hai scelto, secondo le sue condizioni. «Ripristina un backup» legge il file che scegli, solo se è un backup di Naipario, e prima ti avvisa di ciò che verrà sostituito.</li>
+  <li><strong>Scriverci.</strong> Se ci scrivi all'indirizzo di contatto (anche da Impostazioni → Informazioni → Scrivici), riceviamo il tuo indirizzo email e ciò che ci racconti. Lo usiamo solo per risponderti e cancelliamo il messaggio quando la questione è risolta e, al più tardi, un anno dopo averlo ricevuto.</li>
+</ul>
+
+<h2>Dati che escono dal telefono</h2>
+
+<h3>Pubblicità: Google AdMob</h3>
+<p>L'app è gratuita e si sostiene con annunci discreti di Google AdMob, sempre silenziosi: un banner in fondo alla schermata iniziale, alle statistiche, alla sfida del giorno e alla scuola. Non ci sono mai annunci al tavolo (contro la macchina o con telefoni vicini), nella sala della modalità vicina, in «Verifica la distribuzione», nelle impostazioni, in «Altre app di JR Soft» né a schermo intero. Le richieste di annunci non contengono nulla delle tue partite.</p>
+<p>Come in qualsiasi app con AdMob, l'SDK di Google raccoglie l'ID pubblicità di Android (puoi reimpostarlo o eliminarlo da Impostazioni di Android → Google → Annunci), l'identificatore del gruppo di app (app set ID), il tuo indirizzo IP (da cui si ricava una posizione approssimativa), le interazioni con l'app e con gli annunci e dati diagnostici, come arresti anomali e prestazioni. Google li usa per erogare e misurare la pubblicità, per statistiche e per prevenire le frodi, secondo la propria informativa. L'app chiede a Google annunci adatti al massimo agli adolescenti.</p>
+<p>Nello Spazio economico europeo, nel Regno Unito e in Svizzera, l'app mostra il modulo di consenso di Google (la piattaforma di messaggistica per gli utenti, UMP) prima di offrire pubblicità personalizzata. Puoi cambiare la tua scelta quando vuoi in <strong>Impostazioni → Informazioni → Opzioni di privacy degli annunci</strong>. Se rifiuti, vedrai pubblicità non personalizzata (o limitata, senza identificatori, se non accetti nemmeno l'uso dell'archiviazione) e l'app funziona esattamente allo stesso modo.</p>
+<p>Il messaggio di consenso agli annunci è mostrato da Google con un testo comune a tutti i suoi partner pubblicitari, e per questo menziona la geolocalizzazione precisa. Secondo Google, il suo SDK degli annunci usa solo la posizione approssimativa ricavata dall'indirizzo IP, e questa app non gli trasmette alcuna posizione. Puoi rifiutare questo uso in «Gestisci opzioni».</p>
+<p>Come Google utilizza le informazioni delle app che si servono dei suoi servizi: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+
+<h3>Google Play</h3>
+<p>«Valuta l'app» e «Altre app di JR Soft» aprono Google Play. Dopo aver vinto alcune partite, l'app può chiedere a Google Play di mostrarti la sua finestra per valutarla (al massimo una volta ogni quattro mesi); quella finestra è di Google Play, e ciò che scrivi lo riceve Google, non l'app. Per mostrarti solo le app disponibili nel tuo paese, «Altre app di JR Soft» controlla sul telefono il paese della SIM o quello della regione di sistema; questo dato non esce dal telefono. I suoi link a Google Play contengono un parametro che indica solo che provengono da Naipario, senza alcun tuo dato.</p>
+
+<h3>Indirizzo IP</h3>
+<p>Come in qualsiasi app che si collega a internet, i servizi di Google citati ricevono il tuo indirizzo IP al momento della connessione. Questa app non ha server propri, quindi non conserva registri di alcun tipo.</p>
+
+<h2>Terze parti coinvolte</h2>
+<table>
+  <tr><th>Servizio</th><th>A cosa serve</th><th>La sua informativa</th></tr>
+  <tr><td>Google AdMob</td><td>Pubblicità</td><td><a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></td></tr>
+  <tr><td>Google Play e servizi Google Play (Nearby Connections)</td><td>Link allo store e valutazioni; giocare con telefoni vicini</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+  <tr><td>GitHub Pages (GitHub, Inc.)</td><td>Pubblica questa informativa</td><td><a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a></td></tr>
+  <tr><td>Le app che scegli</td><td>Solo quando condividi l'app, salvi un backup o ci scrivi (messaggistica, email, cloud)</td><td>Quella di ciascuna app</td></tr>
+</table>
+
+<h2>Trasferimenti internazionali</h2>
+<p>Google LLC e GitHub, Inc. possono trattare questi dati negli Stati Uniti e in altri paesi. Entrambe aderiscono al quadro UE-USA per la protezione dei dati personali (EU-U.S. Data Privacy Framework), oggetto della decisione di adeguatezza della Commissione europea del 10 luglio 2023, e utilizzano clausole contrattuali tipo quando servono: <a href="https://policies.google.com/privacy/frameworks">policies.google.com/privacy/frameworks</a>. Anche l'indirizzo email di contatto usa un servizio di Google (Gmail).</p>
+
+<h2>Base giuridica e conservazione</h2>
+<p><strong>Base giuridica.</strong> Ciò che viene elaborato sul tuo telefono non arriva a JR Soft: le tue partite, i tuoi progressi e il gioco con telefoni vicini funzionano perché sei tu a chiederlo al gioco (art. 6.1.b GDPR). Per ciò che invece ne esce:</p>
+<ul>
+  <li>Pubblicità personalizzata e uso dell'archiviazione del dispositivo per finalità pubblicitarie nel SEE, nel Regno Unito e in Svizzera: il tuo consenso, che dai o neghi nel modulo di Google e puoi revocare in Impostazioni → Informazioni → Opzioni di privacy degli annunci (art. 6.1.a GDPR e art. 22.2 LSSI-CE).</li>
+  <li>Pubblicità non personalizzata, la sua misurazione, i registri tecnici e la prevenzione delle frodi: il legittimo interesse a finanziare un'app gratuita, a farla funzionare bene e a proteggerla dalle frodi (art. 6.1.f GDPR).</li>
+  <li>Se ci scrivi: il legittimo interesse a risponderti e a risolvere ciò che ci segnali (art. 6.1.f GDPR).</li>
+</ul>
+<p>Google tratta i dati di AdMob e dei servizi Google Play come titolare autonomo, secondo le proprie politiche.</p>
+<p>I dati salvati sul tuo telefono vi restano finché non li cancelli, non disinstalli l'app o non ne cancelli i dati. Questa app non conserva alcun dato fuori dal tuo telefono, tranne i messaggi che ci invii, che vengono cancellati quando la questione è risolta e, al più tardi, un anno dopo averli ricevuti; Google conserva i propri secondo le sue politiche.</p>
+
+<h2 id="seguridad">Sicurezza</h2>
+<p>Ciò che l'app salva si trova nella sua memoria privata, a cui Android non lascia accedere le altre app, e non viene caricato nel backup sul cloud. L'app non ha server né account propri che possano subire una violazione dei dati. La partita con telefoni vicini è cifrata da un telefono all'altro e inizia solo quando chi crea la partita accetta chi vuole unirsi; chi crea la partita e chi si unisce vedete lo stesso codice di 4 cifre per verificare che siete proprio voi. Al rientro dopo un'interruzione, ogni telefono dimostra di essere lo stesso con la chiave di quella partita. La copia su file viene salvata solo dove scegli tu e non ha password, quindi conservala in un posto sicuro. Le connessioni dell'SDK pubblicitario di Google sono cifrate (HTTPS). I messaggi che ci invii sono conservati in un account email a cui accede solo JR Soft, e vengono cancellati nei tempi indicati sopra.</p>
+
+<h2>I tuoi diritti</h2>
+<p>Se risiedi nell'Unione europea, il GDPR e la legge organica spagnola 3/2018 (LOPDGDD) ti riconoscono i diritti di accesso, rettifica, cancellazione, limitazione, portabilità e opposizione. In pratica, questa app non conserva alcun tuo dato fuori dal telefono tranne i messaggi che ci invii (per quelli, scrivici all'indirizzo di contatto); i dati di AdMob e dei servizi Google Play li tratta Google, presso cui puoi esercitare i tuoi diritti (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>). Per ciò che si trova sul tuo telefono:</p>
+<ul>
+  <li><strong>Accesso e portabilità:</strong> salva un backup in un file da Impostazioni → Backup.</li>
+  <li><strong>Cancellazione:</strong> cancella i dati dell'app dalle impostazioni di Android oppure disinstallala. Non serve chiedere niente a nessuno.</li>
+  <li><strong>Opposizione e revoca del consenso:</strong> cambia la tua scelta sulla pubblicità in Impostazioni → Informazioni → Opzioni di privacy degli annunci. Per il gioco con telefoni vicini, revoca l'autorizzazione «Dispositivi nelle vicinanze» nelle impostazioni di Android.</li>
+</ul>
+<p>Puoi anche scrivere all'indirizzo di contatto o presentare reclamo all'<a href="https://www.aepd.es">autorità spagnola per la protezione dei dati (Agencia Española de Protección de Datos)</a> o all'autorità per la protezione dei dati del tuo paese.</p>
+
+<h2>Residenti negli Stati Uniti</h2>
+<p>Se vivi in uno stato degli Stati Uniti con una propria legge sulla privacy (ad esempio California, Colorado, Connecticut, Texas o Virginia), hai il diritto di chiedere che i tuoi dati personali non vengano venduti né condivisi per la pubblicità mirata. Puoi farlo nell'app: Impostazioni → Informazioni → Opzioni di privacy degli annunci → «Don’t sell or share my data». Da quel momento vedrai solo annunci non personalizzati. L'app non invia dati sensibili a nessuno; le tue partite restano sul tuo telefono. Per gli annunci, l'SDK di Google usa identificatori del dispositivo e una posizione approssimativa (a livello di città). Per qualsiasi altra richiesta sui tuoi dati, scrivici a <a href="mailto:demual@gmail.com">demual@gmail.com</a>.</p>
+
+<h2>Residenti in Brasile</h2>
+<p>Se vivi in Brasile, la Legge generale sulla protezione dei dati (LGPD, Legge 13.709/2018) ti riconosce i diritti di conferma e accesso, correzione, anonimizzazione, blocco o eliminazione, portabilità, informazione sui soggetti con cui sono condivisi i tuoi dati e sulla possibilità di non dare il consenso, e revoca del consenso (art. 18). Le basi giuridiche sono quelle descritte in «Base giuridica e conservazione»: il tuo consenso per la pubblicità personalizzata (art. 7, I) e il legittimo interesse per il resto (art. 7, IX). I dati di AdMob e dei servizi Google Play possono essere trattati fuori dal Brasile, con le garanzie descritte in «Trasferimenti internazionali» (art. 33). Come nel resto del mondo, questa app non conserva alcun tuo dato fuori dal telefono tranne i messaggi che ci invii; per qualsiasi richiesta, scrivici a <a href="mailto:demual@gmail.com">demual@gmail.com</a>. Puoi anche presentare reclamo all'Autorità nazionale per la protezione dei dati (ANPD).</p>
+
+<h2>Minori</h2>
+<p>Naipario non è destinata ai minori di 16 anni. Non raccogliamo consapevolmente dati di minori di 16 anni; i dati tecnici inviati da AdMob sono quelli descritti più sopra.</p>
+
+<h2>Modifiche a questa informativa</h2>
+<p>Se questa informativa cambia in modo sostanziale, la nuova versione sarà pubblicata a questo stesso indirizzo con una data di aggiornamento diversa. Puoi sempre aprirla da Impostazioni → Informazioni → Informativa sulla privacy.</p>
+
+<h2>Licenze</h2>
+<p>Naipario usa librerie open source, come Flutter. Usa anche librerie di Google, come quelle degli annunci e dei servizi Google Play. I mazzi (le loro figure e i loro dorsi), le regole, le macchine, le lezioni e gli effetti sonori sono propri di JR Soft; i suoni sono pubblicati con la licenza CC0 1.0. Le librerie usate, con le relative licenze, si trovano nell'app: Impostazioni → Informazioni → Licenze.</p>
+
+<footer>
+<p>Naipario · JR Soft (Javier Román Sáez) · <code>com.jrsoft.baraja</code> · Contatto: <strong><a href="mailto:demual@gmail.com">demual@gmail.com</a></strong> · <a href="index.html#idiomas">Altre lingue</a></p>
+</footer>
+
+</body>
+</html>
